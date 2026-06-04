@@ -60,12 +60,8 @@ const writeCitas = async (citas) => {
 // FUNCIÓN PARA REGISTRAR UNA NUEVA CITA
 // ==========================================
 // Esta función recibe los datos del animal.
-const registrar = async (nombre,edad,
-  tipoAnimal,
-  color,
-  enfermedad
-) => {
-
+const registrar = async (nombre,edad,tipoAnimal,color,enfermedad) => {
+  
   // Primero leemos las citas ya guardadas.
   const citas = await readCitas();
 

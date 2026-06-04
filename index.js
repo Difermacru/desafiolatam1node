@@ -1,5 +1,5 @@
-
 import { registrar, leer } from "./operaciones.js";
+
 // El índice [2] siempre será la operación.
 const operacion = process.argv[2];
 
@@ -54,7 +54,7 @@ if (operacion === "leer") {
 // ==========================================
 // SI EL USUARIO ESCRIBE ALGO INCORRECTO
 // ==========================================
-//SIE EL USUARIO ESCRIBE ALGO DIFERENTE A registrar O leer
+//SI EL USUARIO ESCRIBE ALGO DIFERENTE A registrar O leer
 if (
   operacion !== "registrar" &&
   operacion !== "leer"
